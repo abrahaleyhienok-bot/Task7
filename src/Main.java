@@ -10,7 +10,11 @@ public class Main {
         System.out.println("Is manchesterUnited an instance of League? " + (manchesterUnited instanceof League));
         System.out.println("Is premierLeague an instance of Team? " + (premierLeague instanceof Team));
 
-        
+        System.out.println("\n=== Demonstrating super and final ===");
+        manchesterUnited.displayLeagueInfo();
+        manchesterUnited.showTeamDetails();
+        manchesterUnited.showRules();
+        manchesterUnited.celebrateWin();
     }
 }
 
