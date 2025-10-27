@@ -12,7 +12,9 @@ public class FootballTeam extends Team {
         super.showTeamDetails();
         System.out.println("Total Players: " + totalPlayers);
     }
-
+    public void celebrateWin() {
+        System.out.println(teamName + " celebrates their victory in the " + leagueName + "!");
+    }
 }
 
 
