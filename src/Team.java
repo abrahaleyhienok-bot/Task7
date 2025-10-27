@@ -9,7 +9,9 @@ public class Team extends League {
         this.coachName = coachName;
     }
 
-   
+    public void showTeamDetails() {
+        System.out.println("Team: " + teamName + " | Coach: " + coachName);
+    }
 }
 
 
